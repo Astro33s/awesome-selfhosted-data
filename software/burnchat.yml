@@ -1,28 +1,6 @@
-What is BurnChat?
+BurnChat - Ephemeral disposable chat rooms
+name: BurnChat website_url: https://burnchat.io description: Ephemeral disposable chat rooms with no database. Messages stored in RAM only, destroyed when room is burned or closed. No accounts, no logs, no disk writes. Features include custom room URLs, room passwords, auto-burn, and image sharing. licenses:
 
-Disposable chat rooms with zero logs and no database.
-
-Website: https://burnchat.io
-Category: Communication - Custom Communication Systems
-License: MIT
-Platform: Nodejs
-Features:
-
-No database — messages stored in RAM only
-No access logs, system journal, analytics, or cookies
-No accounts or registration required
-Burn button destroys all data in milliseconds
-Auto-burn option when last user leaves
-Room passwords and custom URLs
-Image sharing (compressed client-side, RAM only)
-Built with Node.js and Socket.IO
-Self-hostable with a single node server.js command
-Blog with technical architecture docs: https://burnchat.io/blog
-
-Checklist:
-
- Self-hosted (single binary/command)
- Free software (MIT license)
- English documentation
- Working demo at https://burnchat.io
- No third-party dependency required
+MIT platforms:
+Nodejs tags:
+Communication - Custom Communication Systems demo_url: https://burnchat.io related_software_url: depends_3rdparty: false
